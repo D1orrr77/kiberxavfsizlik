@@ -7,16 +7,13 @@
   const progress = document.querySelector("#progress");
   const langButtons = [...document.querySelectorAll("[data-set-lang]")];
 
-  // Language switcher (UZ / EN / UZ+ENG)
+  // Language switcher
   function applyLanguage(selectedLang) {
     const lang = ["uz", "en", "both"].includes(selectedLang) ? selectedLang : "uz";
     body.dataset.lang = lang;
-    document.documentElement.lang = lang === "en" ? "en" : "uz";
-
     langButtons.forEach((btn) => {
       btn.setAttribute("aria-pressed", String(btn.dataset.setLang === lang));
     });
-
     try {
       localStorage.setItem("cybersafe_lang", lang);
     } catch {}
@@ -28,25 +25,17 @@
     });
   });
 
-  const savedLang = (() => {
-    try {
-      return localStorage.getItem("cybersafe_lang");
-    } catch {
-      return null;
-    }
-  })();
-
-  applyLanguage(savedLang || body.dataset.lang || "uz");
+  try {
+    const savedLang = localStorage.getItem("cybersafe_lang");
+    if (savedLang) applyLanguage(savedLang);
+  } catch {}
 
   // Mobile navigation
   if (burger && menu) {
     burger.addEventListener("click", () => {
       const opened = burger.getAttribute("aria-expanded") === "true";
       burger.setAttribute("aria-expanded", String(!opened));
-      burger.setAttribute(
-        "aria-label",
-        opened ? "Menyuni ochish" : "Menyuni yopish"
-      );
+      burger.setAttribute("aria-label", opened ? "Menyuni ochish" : "Menyuni yopish");
       menu.classList.toggle("is-open", !opened);
     });
 
@@ -87,68 +76,30 @@
   checks.forEach((input) => input.addEventListener("change", updateMeter));
   updateMeter();
 
-  // Speech synthesis for poster speech list
+  // Speech button on poster page
   const speakBtn = document.querySelector("[data-speak]");
   const speechItems = [...document.querySelectorAll(".speech li")];
-  const supportsSpeech =
-    "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
+  const supportsSpeech = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
 
-  let isSpeaking = false;
-
-  function stopSpeaking() {
-    isSpeaking = false;
-    if (supportsSpeech) {
-      window.speechSynthesis.cancel();
-    }
-    speechItems.forEach((item) => item.classList.remove("is-playing"));
-    speakBtn?.classList.remove("is-playing");
-  }
-
-  function getItemText(li) {
-    const activeLang = body.dataset.lang;
-    if (activeLang === "en") {
-      return (
-        li.querySelector(".t-en")?.textContent?.trim() ||
-        li.textContent?.trim() ||
-        ""
-      );
-    }
-    return (
-      li.querySelector(".t-uz")?.textContent?.trim() ||
-      li.textContent?.trim() ||
-      ""
-    );
-  }
-
-  if (speakBtn && speechItems.length) {
+  if (speakBtn && speechItems.length && supportsSpeech) {
     speakBtn.addEventListener("click", () => {
-      if (!supportsSpeech) return;
-
-      if (isSpeaking) {
-        stopSpeaking();
-        return;
-      }
-
-      stopSpeaking();
-      isSpeaking = true;
-      speakBtn.classList.add("is-playing");
+      window.speechSynthesis.cancel();
+      speechItems.forEach((item) => item.classList.remove("is-playing"));
 
       let index = 0;
       const playNext = () => {
-        if (!isSpeaking || index >= speechItems.length) {
-          stopSpeaking();
-          return;
-        }
-
+        if (index >= speechItems.length) return;
         const item = speechItems[index++];
-        const text = getItemText(item);
-        if (!text) {
-          playNext();
-          return;
-        }
+        const activeLang = body.dataset.lang;
+        const text =
+          (activeLang === "en"
+            ? item.querySelector(".t-en")?.textContent
+            : item.querySelector(".t-uz")?.textContent) ||
+          item.textContent ||
+          "";
 
-        const utterance = new SpeechSynthesisUtterance(text);
-        utterance.lang = body.dataset.lang === "en" ? "en-US" : "uz-UZ";
+        const utterance = new SpeechSynthesisUtterance(text.trim());
+        utterance.lang = activeLang === "en" ? "en-US" : "uz-UZ";
         utterance.rate = 0.95;
         item.classList.add("is-playing");
 
@@ -156,7 +107,6 @@
           item.classList.remove("is-playing");
           playNext();
         };
-
         utterance.onerror = () => {
           item.classList.remove("is-playing");
           playNext();
