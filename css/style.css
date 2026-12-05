@@ -1,96 +1,97 @@
-   /* =========================================
-   DARK PREMIUM — COMPLETE WEBSITE REDESIGN
-   Deep Navy • Purple Gradient • Glassmorphism
-========================================= */
-
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-
-:root {
-  --bg: #080812;
-  --bg-soft: #0d0d1c;
-  --surface: #121225;
-  --surface-light: #19192f;
-  --surface-hover: #20203b;
-
-  --purple: #9065ff;
-  --purple-light: #b49aff;
-  --purple-dark: #7040df;
-  --blue: #658cff;
-  --cyan: #64d9ff;
-
-  --text: #f5f3ff;
-  --text-soft: #c2bed5;
-  --muted: #89869f;
-
-  --border: rgba(174, 145, 255, 0.16);
-  --border-light: rgba(255, 255, 255, 0.09);
-
-  --gradient: linear-gradient(135deg, #8050f5, #b06cff);
-  --gradient-blue: linear-gradient(135deg, #655cff, #8d6bff, #c06cff);
-  --gradient-glow: linear-gradient(135deg, rgba(128, 80, 245, .18), rgba(176, 108, 255, .05));
-
-  --shadow: 0 20px 60px rgba(0, 0, 0, .35);
-  --purple-shadow: 0 12px 35px rgba(128, 80, 245, .22);
-
-  --radius: 20px;
-  --radius-lg: 28px;
-  --transition: .3s ease-in-out;
-}
-
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 100px;
-}
-
-body {
-  margin: 0;
-  min-width: 320px;
-  background:
-    radial-gradient(ellipse at 15% 0%, rgba(112, 64, 223, .13), transparent 35%),
-    radial-gradient(ellipse at 90% 35%, rgba(101, 92, 255, .09), transparent 35%),
-    var(--bg);
-  color: var(--text);
-  font-family: 'DM Sans', sans-serif;
-  font-size: 16px;
-  line-height: 1.7;
-  overflow-x: hidden;
-  -webkit-font-smoothing: antialiased;
-}
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: -1;
-  opacity: .17;
-  background-image:
-    linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
-  background-size: 48px 48px;
-}
-
-img,
-svg {
-  display: block;
-  max-width: 100%;
-}
-
-img {
-  height: auto;
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  margin-top: 0;
-  color: var(--text);
+      /* =========================================
+      DARK PREMIUM — COMPLETE WEBSITE REDESIGN
+      Deep Navy • Purple Gradient • Glassmorphism
+   ========================================= */
+   
+   @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+   
+   :root {
+     --bg: #080812;
+     --bg-soft: #0d0d1c;
+     --surface: #121225;
+     --surface-light: #19192f;
+     --surface-hover: #20203b;
+   
+     --purple: #9065ff;
+     --purple-light: #b49aff;
+     --purple-dark: #7040df;
+     --blue: #658cff;
+     --cyan: #64d9ff;
+   
+     --text: #f5f3ff;
+     --text-soft: #c2bed5;
+     --muted: #89869f;
+   
+     --border: rgba(174, 145, 255, 0.16);
+     --border-light: rgba(255, 255, 255, 0.09);
+   
+     --gradient: linear-gradient(135deg, #8050f5, #b06cff);
+     --gradient-blue: linear-gradient(135deg, #655cff, #8d6bff, #c06cff);
+     --gradient-glow: linear-gradient(135deg, rgba(128, 80, 245, .18), rgba(176, 108, 255, .05));
+   
+     --shadow: 0 20px 60px rgba(0, 0, 0, .35);
+     --purple-shadow: 0 12px 35px rgba(128, 80, 245, .22);
+   
+     --radius: 20px;
+     --radius-lg: 28px;
+     --transition: .3s ease-in-out;
+   }
+   
+   *,
+   *::before,
+   *::after {
+     box-sizing: border-box;
+   }
+   
+   html {
+     scroll-behavior: smooth;
+     scroll-padding-top: 100px;
+   }
+   
+   body {
+     margin: 0;
+     min-width: 320px;
+     background:
+       radial-gradient(ellipse at 15% 0%, rgba(112, 64, 223, .13), transparent 35%),
+       radial-gradient(ellipse at 90% 35%, rgba(101, 92, 255, .09), transparent 35%),
+       var(--bg);
+     color: var(--text);
+     font-family: 'DM Sans', sans-serif;
+     font-size: 16px;
+     line-height: 1.7;
+     overflow-x: hidden;
+     -webkit-font-smoothing: antialiased;
+   }
+   
+   body::before {
+     content: "";
+     position: fixed;
+     inset: 0;
+     pointer-events: none;
+     z-index: -1;
+     opacity: .17;
+     background-image:
+       linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+       linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+     background-size: 48px 48px;
+   }
+   
+   img,
+   svg {
+     display: block;
+     max-width: 100%;
+   }
+   
+   img {
+     height: auto;
+   }
+   
+   h1,
+   h2,
+   h3,
+   h4,
+   h5,
+   h6 {
+     margin-top: 0;
+     color: var(--text);
+   }
