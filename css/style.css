@@ -1,97 +1,160 @@
-      /* =========================================
-      DARK PREMIUM — COMPLETE WEBSITE REDESIGN
-      Deep Navy • Purple Gradient • Glassmorphism
-   ========================================= */
-   
-   @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-   
-   :root {
-     --bg: #080812;
-     --bg-soft: #0d0d1c;
-     --surface: #121225;
-     --surface-light: #19192f;
-     --surface-hover: #20203b;
-   
-     --purple: #9065ff;
-     --purple-light: #b49aff;
-     --purple-dark: #7040df;
-     --blue: #658cff;
-     --cyan: #64d9ff;
-   
-     --text: #f5f3ff;
-     --text-soft: #c2bed5;
-     --muted: #89869f;
-   
-     --border: rgba(174, 145, 255, 0.16);
-     --border-light: rgba(255, 255, 255, 0.09);
-   
-     --gradient: linear-gradient(135deg, #8050f5, #b06cff);
-     --gradient-blue: linear-gradient(135deg, #655cff, #8d6bff, #c06cff);
-     --gradient-glow: linear-gradient(135deg, rgba(128, 80, 245, .18), rgba(176, 108, 255, .05));
-   
-     --shadow: 0 20px 60px rgba(0, 0, 0, .35);
-     --purple-shadow: 0 12px 35px rgba(128, 80, 245, .22);
-   
-     --radius: 20px;
-     --radius-lg: 28px;
-     --transition: .3s ease-in-out;
-   }
-   
-   *,
-   *::before,
-   *::after {
-     box-sizing: border-box;
-   }
-   
-   html {
-     scroll-behavior: smooth;
-     scroll-padding-top: 100px;
-   }
-   
-   body {
-     margin: 0;
-     min-width: 320px;
-     background:
-       radial-gradient(ellipse at 15% 0%, rgba(112, 64, 223, .13), transparent 35%),
-       radial-gradient(ellipse at 90% 35%, rgba(101, 92, 255, .09), transparent 35%),
-       var(--bg);
-     color: var(--text);
-     font-family: 'DM Sans', sans-serif;
-     font-size: 16px;
-     line-height: 1.7;
-     overflow-x: hidden;
-     -webkit-font-smoothing: antialiased;
-   }
-   
-   body::before {
-     content: "";
-     position: fixed;
-     inset: 0;
-     pointer-events: none;
-     z-index: -1;
-     opacity: .17;
-     background-image:
-       linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
-       linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
-     background-size: 48px 48px;
-   }
-   
-   img,
-   svg {
-     display: block;
-     max-width: 100%;
-   }
-   
-   img {
-     height: auto;
-   }
-   
-   h1,
-   h2,
-   h3,
-   h4,
-   h5,
-   h6 {
-     margin-top: 0;
-     color: var(--text);
-   }
+  .formula__parts {
+    gap: 9px;
+  }
+
+  .formula__parts > * {
+    padding: 12px 8px;
+  }
+
+  .panel,
+  .quiz,
+  .player {
+    padding: 21px;
+  }
+
+  .conclusion {
+    padding: 25px 20px;
+  }
+
+  .banner {
+    padding: 23px;
+  }
+
+  .poster-hero h1 {
+    font-size: 2.3rem;
+  }
+
+  .flash__card {
+    min-height: 170px;
+  }
+
+  .option {
+    padding: 13px;
+  }
+
+  .site-footer {
+    padding-top: 40px;
+  }
+}
+
+@media (max-width: 360px) {
+  .container {
+    width: calc(100% - 24px);
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .tag {
+    font-size: .68rem;
+  }
+
+  .btn {
+    padding: 12px 17px;
+    font-size: .86rem;
+  }
+
+  .formula__parts {
+    grid-template-columns: 1fr;
+  }
+
+  .lang button {
+    min-width: 33px;
+    padding: 6px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* =========================================
+   CYBERSAFE — FINAL FIXES
+   Shared styles for index.html and poster.html
+========================================= */
+
+/* Cards: pointer cursor and consistent poster images */
+.pcard,
+.card {
+  cursor: pointer;
+}
+
+.pcard img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+/* The poster HTML uses h2 inside .pcard (not h3). */
+.pcard h2,
+.pcard h3 {
+  margin: 0 0 14px;
+  font-size: 1.3rem;
+}
+
+/* Checklist: four columns on desktop, then responsive columns. */
+.remember .check {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 14px;
+  margin: 0 0 20px;
+  padding: 15px;
+  list-style: disc;
+}
+
+.remember .check li {
+  min-width: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.remember .check label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.remember .check label span {
+  cursor: pointer;
+}
+
+.remember .check input[type="checkbox"] {
+  width: 19px;
+  height: 19px;
+  margin: 3px 0 0;
+  flex: 0 0 auto;
+  accent-color: var(--purple);
+  cursor: pointer;
+}
+
+/* Checklist progress bar — matches the HTML structure. */
+.remember .meter {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  background: transparent;
+}
+
+.remember .meter__bar {
+  width: 100%;
+  height: 12px;
+  overflow: hidden;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, .09);
