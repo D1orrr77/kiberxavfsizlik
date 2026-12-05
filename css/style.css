@@ -1,4 +1,3 @@
-
 /* =========================================
    CYBERSAFE — MAIN STYLESHEET
 ========================================= */
@@ -54,11 +53,13 @@ input {
 
 button {
   color: inherit;
+  cursor: pointer;
 }
 
 a {
   color: inherit;
   text-decoration: none;
+  cursor: pointer;
 }
 
 img {
@@ -437,6 +438,7 @@ body[data-lang="both"] .lang .t-en {
   background: rgba(255, 255, 255, .04);
   font-size: .77rem;
   transition: .25s ease;
+  cursor: pointer;
 }
 
 .chips li a:hover {
@@ -847,6 +849,7 @@ body[data-lang="both"] .lang .t-en {
 
 .say {
   margin-top: 25px;
+  cursor: pointer;
 }
 
 .say.is-speaking {
