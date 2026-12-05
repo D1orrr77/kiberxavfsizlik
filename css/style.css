@@ -1933,3 +1933,15 @@ tbody tr:last-child td {
     transition-duration: .01ms !important;
   }
 }
+/* Rasmli kartochkalar va qisqa kartochkalar */
+.pcard,
+.card {
+  cursor: pointer;
+}
+
+/* Cheklist: katakcha va uning bosiladigan matni */
+.check label,
+.check input[type="checkbox"],
+label.check {
+  cursor: pointer;
+}
