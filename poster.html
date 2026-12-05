@@ -16,57 +16,76 @@
     <div class="progress"><span id="progress"></span></div>
     <header class="site-header">
       <div class="container site-header__bar">
-        <a class="brand" href="index.html"
-          ><span class="brand__mark"><i></i><i></i><i></i><i></i><i></i></span
-          ><span class="brand__name">CyberSafe</span></a
-        >
+        <a class="brand" href="index.html">
+          <span class="brand__mark"><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="brand__name">CyberSafe</span>
+        </a>
         <button
           class="burger"
           type="button"
           aria-expanded="false"
           aria-controls="menu"
+          aria-label="Menyuni ochish"
         >
           <span></span>
         </button>
         <nav class="menu" id="menu">
-          <a href="index.html">Bosh sahifa</a
-          ><a href="#qoidalar">Asosiy qoidalar</a><a href="#nutq">Qisqa nutq</a
-          ><a class="menu__cta" href="index.html">Maqolaga qaytish</a>
+          <a href="index.html">
+            <span class="t-uz">Bosh sahifa</span><span class="t-en">Home</span>
+          </a>
+          <a href="#qoidalar">
+            <span class="t-uz">Asosiy qoidalar</span><span class="t-en">Key Rules</span>
+          </a>
+          <a href="#nutq">
+            <span class="t-uz">Qisqa nutq</span><span class="t-en">Short Speech</span>
+          </a>
+          <a class="menu__cta" href="index.html">
+            <span class="t-uz">Maqolaga qaytish</span><span class="t-en">Back to Article</span>
+          </a>
         </nav>
-<div class="lang">
-    <button type="button" data-set-lang="uz" aria-pressed="true">
-        UZ
-    </button>
-
-    <button type="button" data-set-lang="en" aria-pressed="false">
-        EN
-    </button>
-
-    <button type="button" data-set-lang="both" aria-pressed="false">
-        UZ+ENG
-    </button>
-</div>
+        <div class="lang">
+          <button type="button" data-set-lang="uz" aria-pressed="true">UZ</button>
+          <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+          <button type="button" data-set-lang="both" aria-pressed="false">UZ+ENG</button>
+        </div>
       </div>
     </header>
+
     <main>
       <section class="poster-hero">
         <div class="container poster-hero__inner">
-          <p class="tag">IT MAVZU 02</p>
-          <h1>Kiberxavfsizlik bo‘yicha 5 qoida</h1>
-          <p class="poster-hero__sub">
+          <p class="tag">
+            <span class="t-uz">IT MAVZU 02</span><span class="t-en">IT TOPIC 02</span>
+          </p>
+          <h1>
+            <span class="t-uz">Kiberxavfsizlik bo‘yicha 5 qoida</span>
+            <span class="t-en">5 Rules of Cybersecurity</span>
+          </h1>
+          <p class="poster-hero__sub t-uz">
             To‘xtang, tekshiring, keyin bosing. Hech qachon parol yoki
             tasdiqlash kodini begonalarga bermang.
           </p>
-          <p class="poster-hero__uz">
+          <p class="poster-hero__sub t-en">
+            Pause, verify, then click. Never share your password or verification
+            code with strangers.
+          </p>
+          <p class="poster-hero__uz t-uz">
             Kiberxavfsizlik bo‘yicha qisqa eslatma va taqdimot materiali.
+          </p>
+          <p class="poster-hero__uz t-en">
+            A quick reminder and presentation guide on cybersecurity.
           </p>
         </div>
       </section>
+
       <section class="section" id="qoidalar">
         <div class="container">
           <header class="section__head">
-            <h2>Esda tuting</h2>
-            <p>Eng muhim uchta fikr</p>
+            <h2>
+              <span class="t-uz">Esda tuting</span><span class="t-en">Keep in Mind</span>
+            </h2>
+            <p class="t-uz">Eng muhim uchta fikr</p>
+            <p class="t-en">Three essential takeaways</p>
           </header>
           <div class="pgrid">
             <article class="pcard">
@@ -75,11 +94,19 @@
                 alt="Kuchli parol"
                 loading="lazy"
               />
-              <p class="pcard__by">ASOSIY TUSHUNCHA</p>
-              <h2>Kuchli parol</h2>
-              <p class="pcard__uz">
+              <p class="pcard__by">
+                <span class="t-uz">ASOSIY TUSHUNCHA</span><span class="t-en">CORE CONCEPT</span>
+              </p>
+              <h2>
+                <span class="t-uz">Kuchli parol</span><span class="t-en">Strong Password</span>
+              </h2>
+              <p class="pcard__uz t-uz">
                 Kamida 12–16 belgidan foydalaning; taxmin qilish qiyin bo‘lgan
                 ibora tanlang.
+              </p>
+              <p class="pcard__uz t-en">
+                Use at least 12–16 characters and choose a passphrase that is hard
+                to guess.
               </p>
             </article>
             <article class="pcard">
@@ -88,11 +115,20 @@
                 alt="Ikki bosqichli himoya"
                 loading="lazy"
               />
-              <p class="pcard__by">ASOSIY TUSHUNCHA</p>
-              <h2>Ikki bosqichli himoya</h2>
-              <p class="pcard__uz">
+              <p class="pcard__by">
+                <span class="t-uz">ASOSIY TUSHUNCHA</span><span class="t-en">CORE CONCEPT</span>
+              </p>
+              <h2>
+                <span class="t-uz">Ikki bosqichli himoya</span>
+                <span class="t-en">Two-Factor Security</span>
+              </h2>
+              <p class="pcard__uz t-uz">
                 Paroldan tashqari qo‘shimcha tasdiqlash akkaunt xavfsizligini
                 oshiradi.
+              </p>
+              <p class="pcard__uz t-en">
+                An extra verification step beyond your password strengthens
+                account security.
               </p>
             </article>
             <article class="pcard">
@@ -101,84 +137,137 @@
                 alt="Yangilanishlar"
                 loading="lazy"
               />
-              <p class="pcard__by">ASOSIY TUSHUNCHA</p>
-              <h2>Yangilanishlar</h2>
-              <p class="pcard__uz">
+              <p class="pcard__by">
+                <span class="t-uz">ASOSIY TUSHUNCHA</span><span class="t-en">CORE CONCEPT</span>
+              </p>
+              <h2>
+                <span class="t-uz">Yangilanishlar</span><span class="t-en">Updates</span>
+              </h2>
+              <p class="pcard__uz t-uz">
                 Yangilanishlar ko‘pincha aniqlangan xavfsizlik zaifliklarini
                 tuzatadi.
+              </p>
+              <p class="pcard__uz t-en">
+                Updates often fix newly discovered security vulnerabilities.
               </p>
             </article>
           </div>
         </div>
       </section>
+
       <section class="section section--tint" id="nutq">
         <div class="container">
           <header class="section__head">
-            <h2>Qisqa taqdimot matni</h2>
-            <p>Ovoz chiqarib o‘qish yoki mashq qilish uchun</p>
+            <h2>
+              <span class="t-uz">Qisqa taqdimot matni</span>
+              <span class="t-en">Short Presentation Script</span>
+            </h2>
+            <p class="t-uz">Ovoz chiqarib o‘qish yoki mashq qilish uchun</p>
+            <p class="t-en">For reading aloud or practice</p>
           </header>
           <div class="banner">
-            <h2>Kiberxavfsizlik</h2>
-            <p>
+            <h2>
+              <span class="t-uz">Kiberxavfsizlik</span><span class="t-en">Cybersecurity</span>
+            </h2>
+            <p class="t-uz">
               Kiberxavfsizlik — kompyuterlar, tarmoqlar, dasturlar va shaxsiy
               ma’lumotlarni raqamli tahdidlardan himoya qilish sohasi.
             </p>
-            <p class="banner__uz">
+            <p class="t-en">
+              Cybersecurity is the practice of protecting computers, networks,
+              programs, and personal data from digital threats.
+            </p>
+            <p class="banner__uz t-uz">
               Oddiy odatlar katta xavflarning oldini olishi mumkin. Quyidagi
               qisqa ro‘yxatni o‘zingiz uchun tekshirib chiqing.
             </p>
+            <p class="banner__uz t-en">
+              Simple habits can prevent major risks. Review the short list below
+              for yourself.
+            </p>
             <button class="btn btn--solid say" type="button" data-speak>
-              Matnni eshittirish ▶
+              <span class="t-uz">Matnni eshittirish ▶</span>
+              <span class="t-en">Play Speech ▶</span>
             </button>
           </div>
           <div class="speech">
             <ol>
               <li>
-                <p class="speech__uz">
+                <p class="speech__uz t-uz">
                   Kiberxavfsizlik internet va raqamli qurilmalardan
                   foydalanishda ma’lumotlarning maxfiyligi, yaxlitligi va
                   mavjudligini saqlashga qaratilgan choralar majmuasidir.
                 </p>
+                <p class="speech__en t-en">
+                  Cybersecurity is a set of measures aimed at preserving the
+                  confidentiality, integrity, and availability of data when using
+                  the internet and digital devices.
+                </p>
               </li>
               <li>
-                <p class="speech__uz">
+                <p class="speech__uz t-uz">
                   Phishing — soxta xabar yoki sayt orqali parol va karta
                   ma’lumotlarini qo‘lga kiritishga urinish. Zararli dastur —
                   qurilmaga zarar yetkazishi yoki ma’lumotni o‘g‘irlashi mumkin
                   bo‘lgan dastur.
                 </p>
+                <p class="speech__en t-en">
+                  Phishing is an attempt to steal passwords or card details via
+                  fake messages or websites. Malware is software that can harm a
+                  device or steal data.
+                </p>
               </li>
               <li>
-                <p class="speech__uz">
+                <p class="speech__uz t-uz">
                   Har bir xizmat uchun alohida va uzun parol ishlating. Ikki
                   bosqichli tasdiqlashni yoqing. Qurilma va ilovalarni yangilab
                   boring.
+                </p>
+                <p class="speech__en t-en">
+                  Use a separate, long password for every service. Enable
+                  two-factor authentication. Keep your devices and apps updated.
                 </p>
               </li>
             </ol>
           </div>
         </div>
       </section>
+
       <section class="section">
         <div class="container">
           <div class="conclusion">
-            <h2>Yakuniy fikr</h2>
-            <p>
-              Oddiy odatlar katta xavflarning oldini olishi mumkin. Quyidagi
-              qisqa ro‘yxatni o‘zingiz uchun tekshirib chiqing.
-            </p>
-            <a class="btn btn--line" href="index.html"
-              >Birinchi sahifaga qaytish</a
-            >
+            <div>
+              <h2>
+                <span class="t-uz">Yakuniy fikr</span><span class="t-en">Final Thought</span>
+              </h2>
+              <p class="t-uz">
+                Oddiy odatlar katta xavflarning oldini olishi mumkin. Quyidagi
+                qisqa ro‘yxatni o‘zingiz uchun tekshirib chiqing.
+              </p>
+              <p class="t-en">
+                Simple habits can prevent major risks. Review the short points
+                above and apply them daily.
+              </p>
+            </div>
+            <a class="btn btn--line" href="index.html">
+              <span class="t-uz">Birinchi sahifaga qaytish</span>
+              <span class="t-en">Back to First Page</span>
+            </a>
           </div>
         </div>
       </section>
     </main>
+
     <footer class="site-footer">
       <div class="container site-footer__bar">
         <p>© 2026 CyberSafe</p>
         <nav>
-          <a href="index.html">Bosh sahifa</a><a href="#qoidalar">Qoidalar</a>
+          <a href="index.html">
+            <span class="t-uz">Bosh sahifa</span><span class="t-en">Home</span>
+          </a>
+          <a href="#qoidalar">
+            <span class="t-uz">Qoidalar</span><span class="t-en">Rules</span>
+          </a>
         </nav>
       </div>
     </footer>
