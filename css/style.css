@@ -1,4 +1,4 @@
-/* =========================================
+   /* =========================================
    DARK PREMIUM — COMPLETE WEBSITE REDESIGN
    Deep Navy • Purple Gradient • Glassmorphism
 ========================================= */
@@ -1944,4 +1944,105 @@ tbody tr:last-child td {
 .check input[type="checkbox"],
 label.check {
   cursor: pointer;
+}
+.remember .meter {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  background: transparent;
+}
+
+.remember .meter__bar {
+  width: 100%;
+  height: 12px;
+  overflow: hidden;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, .09);
+}
+
+#meter-fill {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--gradient-blue);
+  box-shadow: 0 0 15px rgba(144, 101, 255, .5);
+  transition: width .4s ease;
+}
+
+#meter-text {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+/* Poster speech list */
+.speech ol {
+  display: grid;
+  gap: 18px;
+  margin: 0;
+  padding-left: 25px;
+}
+
+.speech ol li {
+  padding-left: 5px;
+  color: var(--purple-light);
+}
+
+.speech ol li p {
+  margin-bottom: 0;
+}
+
+/* Footer layout used by both supplied HTML pages */
+.site-footer__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.site-footer__bar p {
+  margin: 0;
+}
+
+.site-footer__bar nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+/* Interactive controls */
+.pcard,
+.card,
+.check,
+.check li,
+.check label,
+.check label span,
+.check input[type="checkbox"],
+label.check {
+  cursor: pointer;
+}
+
+/* Responsive checklist and footer */
+@media (max-width: 900px) {
+  .remember .check {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .remember {
+    padding: 18px;
+  }
+
+  .remember .check {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 10px;
+  }
+
+  .site-footer__bar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
 }
