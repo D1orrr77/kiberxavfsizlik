@@ -213,6 +213,7 @@ body[data-lang="both"] span.t-en::before {
   font-family: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   font-weight: 800;
   font-size: 1.1rem;
+  flex-shrink: 0;
 }
 .brand__mark {
   display: grid;
@@ -255,6 +256,7 @@ body[data-lang="both"] span.t-en::before {
   font-weight: 600;
   font-size: 0.95rem;
   color: #2b3858;
+  white-space: nowrap;
   transition: background 0.2s;
 }
 .menu a:hover {
@@ -267,6 +269,7 @@ body[data-lang="both"] span.t-en::before {
 .menu__cta {
   background: #14213d;
   color: #fff !important;
+  white-space: nowrap;
 }
 .menu__cta:hover {
   background: #2b3858 !important;
@@ -277,6 +280,7 @@ body[data-lang="both"] span.t-en::before {
   border: 1px solid #d8e0ec;
   border-radius: 999px;
   padding: 3px;
+  flex-shrink: 0;
 }
 .lang button {
   font: inherit;
@@ -288,6 +292,7 @@ body[data-lang="both"] span.t-en::before {
   border-radius: 999px;
   cursor: pointer;
   color: #58637d;
+  white-space: nowrap;
 }
 .lang button[aria-pressed="true"] {
   background: #14213d;
@@ -354,12 +359,15 @@ body[data-lang="both"] span.t-en::before {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 6px;
   font: inherit;
   font-weight: 700;
   text-decoration: none;
   padding: 12px 22px;
   border-radius: 12px;
   border: 2px solid #14213d;
+  white-space: nowrap;
+  flex-shrink: 0;
   cursor: pointer;
   transition:
     background 0.2s,
@@ -1208,6 +1216,20 @@ table tbody th {
 }
 
 /* Responsive */
+@media (max-width: 1120px) {
+  .site-header__bar {
+    gap: 10px;
+  }
+  .menu a {
+    padding: 7px 9px;
+    font-size: 0.86rem;
+  }
+  .lang button {
+    padding: 5px 8px;
+    font-size: 0.78rem;
+  }
+}
+
 @media (max-width: 1000px) {
   .pgrid {
     grid-template-columns: repeat(3, 1fr);
@@ -1251,6 +1273,7 @@ table tbody th {
   }
   .menu a {
     padding: 12px 14px;
+    font-size: 0.95rem;
   }
   .site-header__bar {
     flex-wrap: wrap;
